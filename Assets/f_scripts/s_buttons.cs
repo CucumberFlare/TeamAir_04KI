@@ -1,0 +1,53 @@
+using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class s_buttons : MonoBehaviour
+{
+    public float timeToDeath = 10f;
+    public TextMeshProUGUI value;
+    private GameObject findPlayer;
+
+    public void GoToLevelOneButton() => LoadLevel("LevelOne");
+    public void GoToLevelTwoButton() => LoadLevel("LevelTwo");
+    public void GoToLevelThreeButton() => LoadLevel("LevelThree");
+    public void GoToMainMenuButton() => SceneManager.LoadScene("MainMenu");
+
+    public void RestartButton()
+    {
+        string last = PlayerPrefs.GetString("LastLevel", "LevelOne");
+        SceneManager.LoadScene(last);
+    }
+
+    private void LoadLevel(string sceneName)
+    {
+        PlayerPrefs.SetString("LastLevel", sceneName);
+        PlayerPrefs.Save();
+        SceneManager.LoadScene(sceneName);
+    }
+
+    void Start()
+    {
+        findPlayer = GameObject.FindWithTag("Player");
+        if (value != null)
+            value.text = Mathf.CeilToInt(timeToDeath).ToString();
+    }
+
+    void Update()
+    {
+        if (findPlayer == null) return;
+
+        if (timeToDeath > 0f)
+        {
+            timeToDeath -= Time.deltaTime;
+            if (value != null)
+                value.text = Mathf.Max(0, Mathf.CeilToInt(timeToDeath)).ToString();
+        }
+
+        if (timeToDeath <= 0f)
+        {
+            Cursor.lockState = CursorLockMode.Confined;
+            SceneManager.LoadScene("DeathScreen");
+        }
+    }
+}

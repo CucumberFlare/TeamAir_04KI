@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - SwampFlora
+  - Base
+  - Death
+  - CollectedFlora
   layers:
   - Default
   - TransparentFX

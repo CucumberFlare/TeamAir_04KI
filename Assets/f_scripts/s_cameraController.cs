@@ -7,7 +7,7 @@ public class s_cameraController : MonoBehaviour
     private float xRotation = 0f;
 
     void Start()
-    { 
+    {
         //Фиксируем мышь в центре экрана
         Cursor.lockState = CursorLockMode.Locked;
     }
