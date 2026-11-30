@@ -171,19 +171,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 01d93e9479265c24bab1a0b8e533f0f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::s_playerController
+  score: 0
+  floraReward: 10
+  florsCollected: 0
+  currentSceneIndex: 0
   speed: 7
   jumpVelocity: 5
   maxDistance: 3.5
-  progressBar: {fileID: 0}
+  groundCheckDistance: 1.1
+  isFloraCollected: 0
   submitMessage: {fileID: 0}
   collectMessage: {fileID: 0}
-  submitProgressBar: {fileID: 0}
-  scoreText: {fileID: 0}
-  score: 0
-  isFloraCollected: 0
-  floraReward: 10
   currentBase: {fileID: 0}
   currentFlora: {fileID: 0}
+  messageFromBase: {fileID: 0}
+  submitProgressBar: {fileID: 0}
+  progressBar: {fileID: 0}
+  scoreText: {fileID: 0}
+  floraScoreText: {fileID: 0}
+  playerMaterial: {fileID: 0}
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  footstepSource: {fileID: 0}
+  footstepClips: []
+  stepInterval: 0.5
+  stepIntervalRun: 0.32
 --- !u!1 &5366338954541569193
 GameObject:
   m_ObjectHideFlags: 0
