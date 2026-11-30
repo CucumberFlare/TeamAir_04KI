@@ -1,0 +1,511 @@
+fileFormatVersion: 2
+guid: a2db10e4e039e764a8eee7e23b8feed2
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Arm_Elbow
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.57, y: 1.4499999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Elbow.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.57, y: 1.4499999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Forearm
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.74, y: 1.4399999, z: 0}
+      rotation: {x: 0.020770455, y: 0.7068016, z: -0.02077045, w: 0.7068017}
+      scale: {x: 100, y: 99.99999, z: 99.99999}
+    - name: Arm_Forearm.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.74, y: 1.4399999, z: 0}
+      rotation: {x: 0.020770455, y: -0.7068016, z: 0.02077045, w: 0.7068017}
+      scale: {x: 100, y: 99.99999, z: 99.99999}
+    - name: Arm_Forearm_Armor
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.76, y: 1.4399999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Forearm_Armor.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.76, y: 1.4399999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Shoulder
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.27, y: 1.4699999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Shoulder.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.27, y: 1.4699999, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Upper
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.42, y: 1.4599999, z: 0}
+      rotation: {x: 0.0235311, y: 0.70671505, z: -0.023531096, w: 0.7067152}
+      scale: {x: 100.00002, y: 100.00003, z: 100.00003}
+    - name: Arm_Upper.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.42, y: 1.4599999, z: 0}
+      rotation: {x: 0.0235311, y: -0.70671505, z: 0.023531096, w: 0.7067152}
+      scale: {x: 100.00002, y: 100.00003, z: 100.00003}
+    - name: Arm_Wrist_Cuff
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.9025, y: 1.43, z: 0}
+      rotation: {x: 7.8504635e-17, y: 0.70710677, z: -7.850463e-17, w: 0.7071068}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Wrist_Cuff.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.9025, y: 1.43, z: 0}
+      rotation: {x: 7.8504635e-17, y: -0.70710677, z: 7.850463e-17, w: 0.7071068}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Wrist_Light
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.91999996, y: 1.43, z: 0.07}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Arm_Wrist_Light.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.91999996, y: 1.43, z: 0.07}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Abdomen
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.31, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Chest
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.48, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Chest_Front
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.4599999, z: 0.07}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Neck
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.635, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: 0.70710677, w: 0.00000005338508}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Pelvis
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0.96, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Body_Waist
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.15, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Detail_Chest_Panel
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.48, z: 0.18099998}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Detail_Chest_Seam
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.15, y: 1.3800001, z: 0.13749999}
+      rotation: {x: -0.27516577, y: 0.6870792, z: 0.31951904, w: 0.59170395}
+      scale: {x: 100.00001, y: 100, z: 100}
+    - name: Detail_Chest_Seam.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.15, y: 1.3800001, z: 0.13749999}
+      rotation: {x: -0.27516577, y: -0.6870792, z: -0.31951904, w: 0.59170395}
+      scale: {x: 100.00001, y: 100, z: 100}
+    - name: Detail_Shoulder_Green
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.29, y: 1.48, z: 0.12}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Detail_Shoulder_Green.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.29, y: 1.48, z: 0.12}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Backpack
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.39, z: -0.19}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Backpack_Core
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.4, z: -0.315}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Backpack_Light
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.145, y: 1.4399999, z: -0.24499999}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Backpack_Light.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.145, y: 1.4399999, z: -0.24499999}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Backpack_Panel
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.4, z: -0.29}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Belt
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Belt_Pouch
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.24, y: 0.96, z: 0.015}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Belt_Pouch.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.24, y: 0.96, z: 0.015}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Gear_Buckle
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1, z: 0.16}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Index
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Index.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Little
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Little.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Middle
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Middle.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Palm
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 1.025, y: 1.43, z: 0.025238726}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 73.405334, z: 100}
+    - name: Hand_Palm.002
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -1.0262977, y: 1.43, z: 0.025238726}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: -100, y: -73.405334, z: -100}
+    - name: Hand_Ring
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Ring.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Thumb
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Thumb.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Wrist
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.94500005, y: 1.43, z: 0.005}
+      rotation: {x: 7.8504635e-17, y: 0.70710677, z: -7.850463e-17, w: 0.7071068}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Wrist.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.94500005, y: 1.43, z: 0.005}
+      rotation: {x: 7.8504635e-17, y: -0.70710677, z: 7.850463e-17, w: 0.7071068}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Crown
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.88, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Ear_Module
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.17999999, y: 1.76, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Ear_Module.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.17999999, y: 1.76, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Filter
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.095, y: 1.66, z: 0.17999999}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Filter.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.095, y: 1.66, z: 0.17999999}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Helmet
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.77, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Helmet_Rim
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.6899999, z: 0.015}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Mask
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.655, z: 0.155}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Sensor
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.205, y: 1.76, z: 0.04}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Sensor.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.205, y: 1.76, z: 0.04}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Visor
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.78, z: 0.17}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Visor_Frame
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0, y: 1.78, z: 0.125}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Boot
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.095, z: 0.075}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 101.961555}
+    - name: Leg_Boot.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.095, z: 0.075}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 101.961555}
+    - name: Leg_Boot_Sole
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.06078053, z: 0.08}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Boot_Sole.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.06078053, z: 0.08}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.53, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.53, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee_Light
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.55, z: 0.113}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee_Light.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.55, z: 0.113}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee_Pad
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.54, z: 0.075}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Knee_Pad.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.54, z: 0.075}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Shin
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.33999994, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: -0.70710677, w: -0.00000005338508}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Shin.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.33999994, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: -0.70710677, w: -0.00000005338508}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Shin_Armor
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.32, z: 0.044999998}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Shin_Armor.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.32, z: 0.044999998}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Thigh
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.76, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: -0.70710677, w: -0.000000053385076}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Thigh.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.76, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: -0.70710677, w: -0.000000053385076}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Thigh_Volume
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: 0.135, y: 0.76, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Leg_Thigh_Volume.001
+      parentName: "\u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u043A \u043F\u043E\u043B\u0443\u0447\u0448\u0435(Clone)"
+      position: {x: -0.135, y: 0.76, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 2242cbc4b1ae50d4aaff0dd5e6c2213b, type: 3}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 2
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

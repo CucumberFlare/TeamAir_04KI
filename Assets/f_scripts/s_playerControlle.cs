@@ -4,12 +4,14 @@ using System.Runtime.CompilerServices;
 using System.Threading;
 using System.Threading.Tasks;
 using TMPro;
+using UnityEditor.Animations;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class s_playerController : MonoBehaviour
 {
+    public Animator playerAnimator;
     public int score = 0;
     public int floraReward = 10; //сколько очков даёт одна флора
     public int florsCollected = 0; //сколько флор сдано
@@ -59,6 +61,7 @@ public class s_playerController : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+        playerAnimator = GetComponentInChildren<Animator>();
         renderer = GetComponent<Renderer>();
 
         progressBar?.gameObject.SetActive(false);
@@ -167,6 +170,10 @@ public class s_playerController : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Space) && IsGrounded())
         {
             rb.AddForce(Vector3.up * jumpVelocity, ForceMode.Impulse);
+            if (playerAnimator != null)
+            {
+                playerAnimator.SetTrigger("Jump");
+            }
         }
 
         //Механика бега
@@ -179,6 +186,11 @@ public class s_playerController : MonoBehaviour
             Vector3.Distance(transform.position, currentFlora.transform.position) > maxDistance))
         {
             collectMessage?.gameObject.SetActive(false);
+        }
+        if (playerAnimator != null)
+        {
+            bool isMoving = (Input.GetAxisRaw("Horizontal") != 0f || Input.GetAxisRaw("Vertical") != 0f);
+            playerAnimator.SetBool("isRunning", isMoving && IsGrounded());
         }
         HandleFootsteps();
         if (totalFlors > 0 && florsCollected >= totalFlors)
