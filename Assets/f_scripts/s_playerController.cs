@@ -54,6 +54,8 @@ public class s_playerController : MonoBehaviour
     public float stepIntervalRun = 0.32f;
     private float stepTimer = 0f;
 
+
+
     void Start()
     {
         rb = GetComponent<Rigidbody>();
@@ -82,10 +84,12 @@ public class s_playerController : MonoBehaviour
         rb.MovePosition(rb.position + moveInput *
             speed * Time.fixedDeltaTime *
             runMultiplate * florsBoost);
+
     }
 
     void Update()
     {
+
         Vector3 rayDirection = transform.forward;
         rayDirection.y = 0;
         rayDirection.Normalize();
@@ -266,3 +270,124 @@ public class s_playerController : MonoBehaviour
             currentFlora = null;
         }
     }
+    /// <summary>
+    /// Сдача флоры на базе
+    /// </summary>
+    void StartSubmit()
+    {
+        isSubmitting = true;
+        submitTimer = 0f;
+        if (submitProgressBar != null)
+        {
+            messageFromBase?.gameObject?.SetActive(false);
+            submitProgressBar.gameObject.SetActive(true);
+            submitProgressBar.value = 0f;
+        }
+    }
+    /// <summary>
+    /// Если игрок нарушил условия сдачи флоры на базе
+    /// </summary>
+    void CancelSubmit()
+    {
+        isSubmitting = false;
+        submitTimer = 0f;
+        if (submitProgressBar != null)
+        {
+            submitProgressBar.value = 0f;
+            submitProgressBar.gameObject.SetActive(false);
+            messageFromBase?.gameObject?.SetActive(true);
+        }
+    }
+
+    /// <summary>
+    /// Завершение сдачи флоры
+    /// </summary>
+    void CompleteSubmit()
+    {
+        isSubmitting = false;
+        submitTimer = 0f;
+        submitProgressBar?.gameObject.SetActive(false);
+        submitMessage?.gameObject.SetActive(false);
+
+        if (!isFloraCollected) return; //страховка
+
+        isFloraCollected = false;
+        score += floraReward;
+        florsBoost = 1f;
+        if (renderer != null && playerMaterial != null)
+        {
+            renderer.material = playerMaterial;
+        }
+        florsCollected++; //увеличиваем счётчик
+        Invoke(nameof(UpdateScoreUI), 0.01f); //обновляем UI
+    }
+
+    /// <summary>
+    /// Обновляем очки флоры в UI
+    /// </summary>
+    void UpdateScoreUI()
+    {
+        if (scoreText != null)
+            scoreText.text = $"{score}";
+
+        if (floraScoreText != null)
+            floraScoreText.text = $"{florsCollected} / {totalFlors}";
+    }
+
+    ///<summary>
+    ///Проверка на столкновение с зоной смерти
+    ///</summary>
+    void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("Death"))
+        {
+            Cursor.lockState = CursorLockMode.Confined;
+            SceneManager.LoadScene("DeathScreen");
+        }
+    }
+    /// <summary>
+    /// Звуки шагов
+    /// </summary>
+    void HandleFootsteps()
+    {
+        if (footstepSource == null || footstepClips == null || footstepClips.Length == 0)
+            return;
+
+        float moveX = Input.GetAxis("Horizontal");
+        float moveZ = Input.GetAxis("Vertical");
+        bool isMoving = (Mathf.Abs(moveX) > 0.1f || Mathf.Abs(moveZ) > 0.1f);
+        bool isGrounded = Physics.Raycast(transform.position, Vector3.down, 1.1f);
+
+        if (!isMoving || !isGrounded || isProggresing || isSubmitting)
+        {
+            stepTimer = 0f;
+            return;
+        }
+
+        stepTimer -= Time.deltaTime;
+        if (stepTimer <= 0f)
+        {
+            stepTimer = (runMultiplate > 1f) ? stepIntervalRun : stepInterval;
+            AudioClip clip = footstepClips[UnityEngine.Random.Range(0, footstepClips.Length)];
+            footstepSource.pitch = UnityEngine.Random.Range(0.9f, 1.1f);
+            footstepSource.PlayOneShot(clip);
+        }
+    }
+    bool IsGrounded()
+    {
+        // луч из центра вниз, игнорируем триггеры и себя
+        return Physics.Raycast(transform.position, Vector3.down, groundCheckDistance,
+                               groundMask, QueryTriggerInteraction.Ignore);
+    }
+    /// <summary>
+    /// Вызывается спавнером при старте новой волны флор.
+    /// </summary>
+    public void StartNewFloraWave(int newTotal)
+    {
+        totalFlors = newTotal;
+        florsCollected = 0;
+        isFloraCollected = false;
+        florsBoost = 1f;
+        UpdateScoreUI();
+    }
+}
