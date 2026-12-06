@@ -2911,7 +2911,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4182502454049012132, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: timeToDeath
-      value: 50
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 5321355552785061805, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: m_text

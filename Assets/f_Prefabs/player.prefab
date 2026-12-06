@@ -169,10 +169,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 907053939639817578}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 01d93e9479265c24bab1a0b8e533f0f9, type: 3}
+  m_Script: {fileID: 11500000, guid: cc024659fe7322b4893b566727d625ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::s_playerController
-  playerAnimator: {fileID: 8373096760652803264}
   score: 0
   floraReward: 10
   florsCollected: 0
@@ -400,10 +399,5 @@ PrefabInstance:
 --- !u!4 &2509380137897883322 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2242cbc4b1ae50d4aaff0dd5e6c2213b, type: 3}
-  m_PrefabInstance: {fileID: 2691360982351974737}
-  m_PrefabAsset: {fileID: 0}
---- !u!95 &8373096760652803264 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 5866666021909216657, guid: 2242cbc4b1ae50d4aaff0dd5e6c2213b, type: 3}
   m_PrefabInstance: {fileID: 2691360982351974737}
   m_PrefabAsset: {fileID: 0}

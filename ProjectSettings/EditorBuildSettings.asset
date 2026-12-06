@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/f_Scenes/MainMenu.unity
     guid: 59df1265bc0ba9f49ac07031b5440224
   - enabled: 1
+    path: Assets/f_Scenes/LevelMenu.unity
+    guid: 4cadff51d142f4240847fd9d01850172
+  - enabled: 1
     path: Assets/f_Scenes/LevelOne.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1

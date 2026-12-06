@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
 public class s_buttons : MonoBehaviour
@@ -12,6 +13,9 @@ public class s_buttons : MonoBehaviour
     public void GoToLevelTwoButton() => LoadLevel("LevelTwo");
     public void GoToLevelThreeButton() => LoadLevel("LevelThree");
     public void GoToMainMenuButton() => SceneManager.LoadScene("MainMenu");
+    public void GoToLevelMenu() => SceneManager.LoadScene("LevelMenu");
+    public void OnApplicationQuit() => Application.Quit();
+ 
 
     public void RestartButton()
     {
