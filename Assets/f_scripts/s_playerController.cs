@@ -40,7 +40,7 @@ public class s_playerController : MonoBehaviour
     public Slider progressBar;
     public TMP_Text scoreText; //UI для отображения очков
     public TMP_Text floraScoreText; //UI для отображения числа флоры
-    
+
     private Rigidbody rb;
     private Renderer renderer;
     private Coroutine Symbiosis;
@@ -84,7 +84,7 @@ public class s_playerController : MonoBehaviour
         rb.MovePosition(rb.position + moveInput *
             speed * Time.fixedDeltaTime *
             runMultiplate * florsBoost);
-        
+
     }
 
     void Update()
