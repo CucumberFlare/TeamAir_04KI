@@ -6,6 +6,7 @@ public class s_floraBud : MonoBehaviour
     public Transform player;                 // игрок
     public Transform flora;                  // флора, у которой сидит шишка
     public s_cameraController cameraController; // для сужения FOV
+    public GameObject budMessage;            // сообщение дотрагивания до шишки
 
     [Header("Прыжки")]
     public float detectRadius = 4f;          // радиус, с которого шишка начинает прыгать
@@ -21,6 +22,7 @@ public class s_floraBud : MonoBehaviour
     private float jumpTimer = 0f;
     private bool isJumping = false;
     private bool isBudUsed = false;
+    public s_vignetteController vignetteController;
 
     void Start()
     {
@@ -31,6 +33,7 @@ public class s_floraBud : MonoBehaviour
             var p = GameObject.FindWithTag("Player");
             if (p != null) player = p.transform;
         }
+        budMessage?.gameObject.SetActive(false);
     }
 
     void Update()
@@ -55,8 +58,19 @@ public class s_floraBud : MonoBehaviour
             && Input.GetKeyDown(interactKey))
         {
             isBudUsed = true;
+            budMessage?.gameObject.SetActive(true);
+            // Сужение FOV
             if (cameraController != null)
+            {
                 cameraController.ZoomIn();
+            }
+
+            // Включаем затемнение
+            if (vignetteController != null)
+            {
+                vignetteController.EnableVignette();
+            }
+               
         }
     }
 

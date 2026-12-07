@@ -25,6 +25,7 @@ public class s_playerController : MonoBehaviour
     private float submitTimer = 0f;
     public float maxDistance = 3.5f;
     public float groundCheckDistance = 1.1f;
+    private float jumpBoost = 1f;  // Мультипликатор высоты прыжка
 
     private bool isSubmitting = false;
     public bool isFloraCollected = false;
@@ -70,7 +71,8 @@ public class s_playerController : MonoBehaviour
         currentBase = GameObject.FindWithTag("Base");
 
         GameObject[] flors = GameObject.FindGameObjectsWithTag("SwampFlora");
-        totalFlors = flors != null ? flors.Length : 0;
+        GameObject[] jumpFlors = GameObject.FindGameObjectsWithTag("JumpFlora");
+        totalFlors = (flors != null ? flors.Length : 0) + (jumpFlors != null ? jumpFlors.Length : 0);
 
         UpdateScoreUI();
         currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
@@ -107,7 +109,7 @@ public class s_playerController : MonoBehaviour
         bool hitSomething = Physics.Raycast(ray, out hit, maxDistance);
 
         //Флора 
-        if (hitSomething && hit.collider.CompareTag("SwampFlora") && !isFloraCollected)
+        if (hitSomething && (hit.collider.CompareTag("SwampFlora") || hit.collider.CompareTag("JumpFlora")) && !isFloraCollected)
         {
             currentFlora = hit.collider.gameObject;
             collectMessage?.gameObject.SetActive(true);
@@ -170,10 +172,10 @@ public class s_playerController : MonoBehaviour
 
         if (Input.GetKeyUp(KeyCode.E) && isProggresing) { StopSymbiosis(); }
 
-        //Механика прыжка (ИСХОДНАЯ ВЕРСИЯ)
+        //Механика прыжка
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            rb.AddForce(Vector3.up * jumpVelocity, ForceMode.Impulse);
+            rb.AddForce(Vector3.up * jumpVelocity * jumpBoost, ForceMode.Impulse);
         }
 
         //Механика бега
@@ -259,21 +261,34 @@ public class s_playerController : MonoBehaviour
         Symbiosis = null;
         progressBar?.gameObject.SetActive(false);
         isFloraCollected = true;
-        florsBoost = 1.5f;
-        messageFromBase?.gameObject.SetActive(true);
 
-        if (renderer != null)
-            renderer.material.color = Color.white;
-
+        // Проверяем, что флора всё ещё существует (не уничтожена и не убежала)
         if (currentFlora != null)
         {
-            //отключаем свет у флоры
+            if (currentFlora.CompareTag("JumpFlora"))
+            {
+                // Если это прыжковая флора
+                jumpBoost = 1.5f; // Увеличиваем высоту прыжка в 1.5 раза
+                florsBoost = 1f;  // Скорость оставляем обычной
+            }
+            // Если это SwampFlora
+            else 
+            {
+                // Если это обычная флора
+                florsBoost = 1.5f; // Увеличиваем скорость в 1.5 раза
+                jumpBoost = 1f;    // Прыжок оставляем обычным
+            }
+            // Включаем подсказку, что флору можно сдавать на базе
+            messageFromBase?.gameObject.SetActive(true);
+            // Ищем все источники света в дочерних объектах флоры (даже выключенные)
             Light[] lights = currentFlora.GetComponentsInChildren<Light>(true);
             foreach (var l in lights)
+            {
                 l.enabled = false;
-
-            //меняем тег, чтобы луч её больше не ловил
+            }
             currentFlora.tag = "CollectedFlora";
+
+            // Очищаем ссылку, так как флора уже "в руках" игрока
             currentFlora = null;
         }
     }
@@ -321,6 +336,7 @@ public class s_playerController : MonoBehaviour
         isFloraCollected = false;
         score += floraReward;
         florsBoost = 1f;
+        jumpBoost = 1f;
         florsCollected++; //увеличиваем счётчик
         Invoke(nameof(UpdateScoreUI), 0.01f); //обновляем UI
     }
