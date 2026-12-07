@@ -44,7 +44,7 @@ public class s_playerController : MonoBehaviour
     private Rigidbody rb;
     private Renderer renderer;
     private Coroutine Symbiosis;
-    public Material playerMaterial;
+    public Animator animator;
     public LayerMask groundMask = ~0;
 
     [Header("Звук шагов")]
@@ -81,10 +81,17 @@ public class s_playerController : MonoBehaviour
         float x = Input.GetAxis("Horizontal");
         float z = Input.GetAxis("Vertical");
         Vector3 moveInput = (transform.forward * z + transform.right * x).normalized;
-        rb.MovePosition(rb.position + moveInput *
-            speed * Time.fixedDeltaTime *
-            runMultiplate * florsBoost);
 
+        // фактическое смещение за текущий кадр
+        Vector3 delta = moveInput * speed * Time.fixedDeltaTime * runMultiplate * florsBoost;
+        rb.MovePosition(rb.position + delta);
+
+        // передаём в Animator фактическую скорость в секунду
+        float currentSpeed = delta.magnitude / Time.fixedDeltaTime;
+        if (animator != null)
+        {
+            animator.SetFloat("Speed", currentSpeed);
+        }
     }
 
     void Update()
@@ -163,8 +170,8 @@ public class s_playerController : MonoBehaviour
 
         if (Input.GetKeyUp(KeyCode.E) && isProggresing) { StopSymbiosis(); }
 
-        //Механика прыжка
-        if (Input.GetKeyDown(KeyCode.Space) && IsGrounded())
+        //Механика прыжка (ИСХОДНАЯ ВЕРСИЯ)
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             rb.AddForce(Vector3.up * jumpVelocity, ForceMode.Impulse);
         }
@@ -314,10 +321,6 @@ public class s_playerController : MonoBehaviour
         isFloraCollected = false;
         score += floraReward;
         florsBoost = 1f;
-        if (renderer != null && playerMaterial != null)
-        {
-            renderer.material = playerMaterial;
-        }
         florsCollected++; //увеличиваем счётчик
         Invoke(nameof(UpdateScoreUI), 0.01f); //обновляем UI
     }
