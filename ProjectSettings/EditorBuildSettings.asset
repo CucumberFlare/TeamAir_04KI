@@ -21,6 +21,9 @@ EditorBuildSettings:
     path: Assets/f_Scenes/LevelThree.unity
     guid: 20e24354ecc533c4eb09a5e65bffb81d
   - enabled: 1
+    path: Assets/f_Scenes/WinScreen.unity
+    guid: e24b77b0cc5824446abf62da2b7a323a
+  - enabled: 1
     path: Assets/f_Scenes/DeathScreen.unity
     guid: 63867cfa5a07b5f4bb4af6fe6b6f7282
   m_configObjects:

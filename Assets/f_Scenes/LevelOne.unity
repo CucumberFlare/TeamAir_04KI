@@ -837,7 +837,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -10.441, y: 0, z: -17.624}
-  m_LocalScale: {x: 47.637386, y: 11.402347, z: 49.63029}
+  m_LocalScale: {x: 23.601543, y: 5.6491966, z: 24.58891}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1533,6 +1533,26 @@ PrefabInstance:
     - target: {fileID: 4182502454049012132, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: timeToDeath
       value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 4273918252957738590, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_fontSize
+      value: 48.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 4273918252957738590, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: a2f32e24c7791e94f96597315c8c9fda, type: 2}
+    - target: {fileID: 4273918252957738590, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4273918252957738590, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 394275765573162302, guid: a2f32e24c7791e94f96597315c8c9fda, type: 2}
+    - target: {fileID: 4273918252957738590, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5321355552785061805, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: m_text
