@@ -54,6 +54,10 @@ public class s_playerController : MonoBehaviour
     public float stepInterval = 0.5f;
     public float stepIntervalRun = 0.32f;
     private float stepTimer = 0f;
+    [Header("Звуки флоры")]
+    public AudioSource floraAudioSource; // Отдельный источник (или можно использовать footstepSource)
+    public AudioClip floraPickupClip;    // Звук сбора (например, срыв растения)
+    public AudioClip floraSubmitClip;    // Звук сдачи (например, приятный звон)
 
 
 
@@ -261,6 +265,10 @@ public class s_playerController : MonoBehaviour
         Symbiosis = null;
         progressBar?.gameObject.SetActive(false);
         isFloraCollected = true;
+        if (floraAudioSource != null && floraPickupClip != null)
+        {
+            floraAudioSource.PlayOneShot(floraPickupClip);
+        }
 
         // Проверяем, что флора всё ещё существует (не уничтожена и не убежала)
         if (currentFlora != null)
@@ -339,6 +347,10 @@ public class s_playerController : MonoBehaviour
         jumpBoost = 1f;
         florsCollected++; //увеличиваем счётчик
         Invoke(nameof(UpdateScoreUI), 0.01f); //обновляем UI
+        if (floraAudioSource != null && floraSubmitClip != null)
+        {
+            floraAudioSource.PlayOneShot(floraSubmitClip);
+        }
     }
 
     /// <summary>

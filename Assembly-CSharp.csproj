@@ -52,7 +52,6 @@
     <Analyzer Include="D:\UnityVersions\6000.6.7f1\Editor\Data\BCLExtensions\TargetingPacks\netstandard2.1\analyzers\dotnet\roslyn4.0\cs\System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\NewMonoBehaviourScript.cs" />
     <Compile Include="Assets\f_scripts\s_floraBud.cs" />
     <Compile Include="Assets\f_scripts\s_cameraController.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
