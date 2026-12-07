@@ -263,7 +263,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.33036712, g: 0.027767902, b: 0.4528302, a: 1}
   m_Intensity: 2
   m_Range: 10
   m_SpotAngle: 30
@@ -307,7 +307,7 @@ Light:
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
-  m_ColorTemperature: 5000
+  m_ColorTemperature: 14732
   m_UseColorTemperature: 1
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
   m_UseBoundingSphereOverride: 0
@@ -1475,6 +1475,30 @@ PrefabInstance:
     - target: {fileID: 1565165866793951007, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 325
+      objectReference: {fileID: 0}
+    - target: {fileID: 2347432589760673327, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 151.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2347432589760673327, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -768.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2882667779140249903, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 135.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 2882667779140249903, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -774
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593451976250891700, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 168
+      objectReference: {fileID: 0}
+    - target: {fileID: 3593451976250891700, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -776.7
       objectReference: {fileID: 0}
     - target: {fileID: 3749123755514089540, guid: 30fff04bce3b91e488e1ccf48b12870a, type: 3}
       propertyPath: m_AnchorMax.y

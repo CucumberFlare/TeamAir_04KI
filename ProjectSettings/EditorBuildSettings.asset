@@ -15,20 +15,11 @@ EditorBuildSettings:
     path: Assets/f_Scenes/LevelOne.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/f_Scenes/WinScreenOne.unity
-    guid: ee0feb439fdfe654e898a2dcf6790f05
-  - enabled: 1
     path: Assets/f_Scenes/LevelTwo.unity
     guid: 15770f207dbd1c047ae583c431402ae1
   - enabled: 1
-    path: Assets/f_Scenes/WinScreenTwo.unity
-    guid: 24eca94f24a2b044fb85ee9f38634c44
-  - enabled: 1
     path: Assets/f_Scenes/LevelThree.unity
     guid: 20e24354ecc533c4eb09a5e65bffb81d
-  - enabled: 1
-    path: Assets/f_Scenes/WinScreenThree.unity
-    guid: 2897607487a288e499102b66812760a7
   - enabled: 1
     path: Assets/f_Scenes/DeathScreen.unity
     guid: 63867cfa5a07b5f4bb4af6fe6b6f7282
