@@ -46,7 +46,7 @@ public class s_playerController : MonoBehaviour
     private Renderer renderer;
     private Coroutine Symbiosis;
     public Animator animator;
-    public LayerMask groundMask = ~0;
+    public LayerMask groundMask = 0;
 
     [Header("Звук шагов")]
     public AudioSource footstepSource;
@@ -177,7 +177,7 @@ public class s_playerController : MonoBehaviour
         if (Input.GetKeyUp(KeyCode.E) && isProggresing) { StopSymbiosis(); }
 
         //Механика прыжка
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space) && IsGrounded())
         {
             rb.AddForce(Vector3.up * jumpVelocity * jumpBoost, ForceMode.Impulse);
         }
