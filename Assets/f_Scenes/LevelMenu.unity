@@ -238,6 +238,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a6e64368a8bcbb4d81c6af4eaf7d2fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::s_buttons
+  last: 
   timeToDeath: 10
   value: {fileID: 0}
 --- !u!1 &158146071
@@ -584,8 +585,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -105.1, y: 0}
-  m_SizeDelta: {x: 35.2376, y: 30}
+  m_AnchoredPosition: {x: 0.49999428, y: 73.43711}
+  m_SizeDelta: {x: 52.9701, y: 26.4851}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &289598745
 MonoBehaviour:
@@ -717,8 +718,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 101.74452, y: 0}
-  m_SizeDelta: {x: 38.7433, y: 30}
+  m_AnchoredPosition: {x: 0.5, y: -58.9}
+  m_SizeDelta: {x: 52.9701, y: 26.4851}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &316642754
 MonoBehaviour:
@@ -1051,8 +1052,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -28, y: -2}
-  m_SizeDelta: {x: 305.2445, y: 78.792}
+  m_AnchoredPosition: {x: 0.000021935, y: -102.68}
+  m_SizeDelta: {x: 155.393, y: 205.364}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1037206478
 GameObject:
@@ -1629,8 +1630,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -835.751, y: 435.4}
-  m_SizeDelta: {x: 123.274, y: 98.269}
+  m_AnchoredPosition: {x: -835.751, y: 425.812}
+  m_SizeDelta: {x: 123.274, y: 110.517}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1285799536
 MonoBehaviour:
@@ -1762,8 +1763,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.3, y: 0}
-  m_SizeDelta: {x: 35.2376, y: 30}
+  m_AnchoredPosition: {x: 0.50000095, y: 5.8119044}
+  m_SizeDelta: {x: 52.9701, y: 26.4851}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2117395518
 MonoBehaviour:
