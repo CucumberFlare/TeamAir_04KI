@@ -80,6 +80,16 @@ public class s_playerController : MonoBehaviour
 
         UpdateScoreUI();
         currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+
+        string currentScene = SceneManager.GetActiveScene().name;
+
+        // Проверяем, что это действительно уровень, а не меню
+        if (currentScene.StartsWith("Level"))
+        {
+            PlayerPrefs.SetString("LastLevel", currentScene);
+            PlayerPrefs.Save();
+            Debug.Log("Текущий уровень сохранен в память: " + currentScene);
+        }
     }
 
     void FixedUpdate()

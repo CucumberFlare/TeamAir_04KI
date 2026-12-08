@@ -10,14 +10,19 @@ public class s_buttons : MonoBehaviour
     public TextMeshProUGUI value;
     private GameObject findPlayer;
 
-    public void GoToLevelOneButton() => SceneManager.LoadScene("LevelOne");
-    public void GoToLevelTwoButton() => SceneManager.LoadScene("LevelTwo");
-    public void GoToLevelThreeButton() => SceneManager.LoadScene("LevelThree");
+    public void GoToLevelOneButton() => LoadLevel("LevelOne");
+    public void GoToLevelTwoButton() => LoadLevel("LevelTwo");
+    public void GoToLevelThreeButton() => LoadLevel("LevelThree");
     public void GoToMainMenuButton() => SceneManager.LoadScene("MainMenu");
     public void GoToLevelMenu() => SceneManager.LoadScene("LevelMenu");
     public void OnApplicationQuit() => Application.Quit();
 
- 
+    private void LoadLevel(string sceneName)
+    {
+        PlayerPrefs.SetString("LastLevel", sceneName); // Сохраняем!
+        PlayerPrefs.Save(); // Записываем на диск
+        SceneManager.LoadScene(sceneName);
+    }
 
     public void RestartButton()
     {
